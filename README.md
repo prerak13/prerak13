@@ -2,13 +2,13 @@
 
 ## 🚀 About Me
 
-### 📝 Founder -> [MyDiary](dailydiary.ca).
+### 📝 Founder -> [DailyDiary](dailydiary.ca).
 
 💻 I'm a Senior Software Developer
 
 🎓 I have worked at various companies including Intuit, Huawei, Arcticwolf and TCS.
 
-👨🏻‍💻 Currently I am looking for new oppertunities and also developing a Rag based wellness application [MyDiary](dailydiary.ca).
+👨🏻‍💻 Currently I am looking for new oppertunities and also developing a Rag based wellness application [DailyDiary](dailydiary.ca).
 
 💫 My field of interest is Cloud, Backend and Full Stack development.
 
