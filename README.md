@@ -2,11 +2,13 @@
 
 ## 🚀 About Me
 
-💻 I'm a Senior Software Developer & AWS CERTIFIED CLOUD PRACTITIONER.
+### 📝 Founder -> [MyDiary](dailydiary.ca).
+
+💻 I'm a Senior Software Developer
 
 🎓 I have worked at various companies including Intuit, Huawei, Arcticwolf and TCS.
 
-👨🏻‍💻 Currently I am looking for new oppertunities and also developing a Rag based wellness application [MyDiary](https://github.com/prerak13/MyDiary).
+👨🏻‍💻 Currently I am looking for new oppertunities and also developing a Rag based wellness application [MyDiary](dailydiary.ca).
 
 💫 My field of interest is Cloud, Backend and Full Stack development.
 
