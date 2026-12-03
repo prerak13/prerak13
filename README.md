@@ -2,7 +2,7 @@
 
 ## 🚀 About Me
 
-### 📝 Founder -> [DailyDiary](https://dailydiary.ca).
+### 📝 Founder -> [DailyDiary](https://dailydiary.ca) [www.dailydiary.ca](https://dailydiary.ca)
 
 💻 I'm a Senior Software Developer
 
